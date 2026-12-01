@@ -14,19 +14,19 @@ x install sh
 
 ## Code insight
 
-Total: **46,138** lines of code across **106** files in the top 5 languages.
+Total: **46,130** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 39,867 | 9,671 | 2,314 | 96 |
+| Go | 39,859 | 10,194 | 2,227 | 96 |
 | Json | 6,200 | 0 | 0 | 2 |
 | Sh | 58 | 13 | 19 | 3 |
 | Dockerfile | 13 | 0 | 3 | 1 |
-| Markdown | 0 | 1,735 | 275 | 4 |
+| Markdown | 0 | 1,761 | 278 | 4 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.7 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
@@ -42,41 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.14.1` (2026-09-06)
-- **Last commit**: 2026-11-25
+- **Latest**: `v3.15.0` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 9,228 · **Forks**: 466 · **Open issues**: 1,008 · **Contributors**: 105
+- **Stars**: 9,234 · **Forks**: 466 · **Open issues**: 1,009 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 302 · **Open PRs**: 1 · **Closed issues**: 957 · **Open issues**: 51 · **Commits**: 4622
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 963 · **Open issues**: 46 · **Commits**: 4706
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 0 | 9 | 3 | 111 |
-| last60d | 2026-10-01 | 0 | 2 | 0 | 21 | 3 | 186 |
-| 90d | 2026-09-01 | 1 | 5 | 1 | 27 | 3 | 297 |
-| last180d | 2026-06-03 | 2 | 14 | 1 | 55 | 4 | 487 |
-| 360d | 2025-12-05 | 4 | 31 | 1 | 129 | 6 | 637 |
-| last720d | 2024-12-10 | 6 | 52 | 1 | 206 | 10 | 955 |
+| 30d | 2026-11-01 | 1 | 1 | 0 | 13 | 0 | 195 |
+| last60d | 2026-10-02 | 1 | 2 | 0 | 25 | 0 | 270 |
+| 90d | 2026-09-02 | 2 | 5 | 0 | 31 | 0 | 381 |
+| last180d | 2026-06-04 | 3 | 15 | 0 | 60 | 0 | 571 |
+| 360d | 2025-12-06 | 5 | 32 | 0 | 134 | 2 | 721 |
+| last720d | 2024-12-11 | 7 | 53 | 0 | 211 | 6 | 1039 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [shfmt_v3.14.1_darwin_amd64](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_amd64) | 3.4 MiB | `native/darwin/x64` |
-| [shfmt_v3.14.1_darwin_arm64](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_arm64) | 3.2 MiB | `native/darwin/arm64` |
-| [shfmt_v3.14.1_linux_386](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_386) | 3.2 MiB | `other` |
-| [shfmt_v3.14.1_linux_amd64](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64) | 3.4 MiB | `native/linux/x64` |
-| [shfmt_v3.14.1_linux_arm](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm) | 3.4 MiB | `native/linux/arm` |
-| [shfmt_v3.14.1_linux_arm64](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64) | 3.2 MiB | `native/linux/arm64` |
-| [shfmt_v3.14.1_windows_386.exe](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_386.exe) | 3.4 MiB | `native/win/x64` |
-| [shfmt_v3.14.1_windows_amd64.exe](https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_amd64.exe) | 3.6 MiB | `native/win/x64` |
+| [shfmt_v3.15.0_darwin_amd64](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_amd64) | 3.5 MiB | `native/darwin/x64` |
+| [shfmt_v3.15.0_darwin_arm64](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_arm64) | 3.3 MiB | `native/darwin/arm64` |
+| [shfmt_v3.15.0_linux_386](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_386) | 3.3 MiB | `other` |
+| [shfmt_v3.15.0_linux_amd64](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64) | 3.5 MiB | `native/linux/x64` |
+| [shfmt_v3.15.0_linux_arm](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm) | 3.4 MiB | `native/linux/arm` |
+| [shfmt_v3.15.0_linux_arm64](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64) | 3.3 MiB | `native/linux/arm64` |
+| [shfmt_v3.15.0_windows_386.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_386.exe) | 3.5 MiB | `native/win/x64` |
+| [shfmt_v3.15.0_windows_amd64.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe) | 3.7 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:39:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:55:22Z._
