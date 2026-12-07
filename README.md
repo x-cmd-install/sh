@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,248 · **Forks**: 468 · **Open issues**: 1,022 · **Contributors**: 104
+- **Stars**: 9,250 · **Forks**: 469 · **Open issues**: 1,023 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 975 · **Open issues**: 47 · **Commits**: 4761
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 1 · **Closed issues**: 975 · **Open issues**: 48 · **Commits**: 4761
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 1 | 0 | 20 | 1 | 205 |
-| last60d | 2026-10-07 | 1 | 2 | 0 | 37 | 1 | 320 |
-| 90d | 2026-09-07 | 1 | 3 | 0 | 43 | 1 | 429 |
-| last180d | 2026-06-09 | 3 | 15 | 0 | 72 | 1 | 624 |
-| 360d | 2025-12-11 | 5 | 31 | 0 | 145 | 3 | 770 |
-| last720d | 2024-12-16 | 7 | 53 | 0 | 223 | 7 | 1094 |
+| 30d | 2026-11-07 | 1 | 1 | 1 | 20 | 2 | 205 |
+| last60d | 2026-10-08 | 1 | 2 | 1 | 37 | 2 | 320 |
+| 90d | 2026-09-08 | 1 | 3 | 1 | 43 | 2 | 429 |
+| last180d | 2026-06-10 | 3 | 15 | 1 | 69 | 2 | 624 |
+| 360d | 2025-12-12 | 5 | 31 | 1 | 143 | 4 | 770 |
+| last720d | 2024-12-17 | 7 | 53 | 1 | 223 | 8 | 1094 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:50:58Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:18Z._
