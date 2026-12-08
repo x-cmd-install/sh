@@ -14,15 +14,15 @@ x install sh
 
 ## Code insight
 
-Total: **46,263** lines of code across **103** files in the top 5 languages.
+Total: **47,483** lines of code across **104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 39,992 | 10,292 | 2,173 | 93 |
-| Json | 6,200 | 0 | 0 | 2 |
+| Go | 41,143 | 10,632 | 2,205 | 94 |
+| Json | 6,269 | 0 | 0 | 2 |
 | Sh | 58 | 13 | 19 | 3 |
 | Dockerfile | 13 | 0 | 3 | 1 |
-| Markdown | 0 | 2,292 | 363 | 4 |
+| Markdown | 0 | 2,731 | 440 | 4 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.15.0` (2026-12-01)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 9,250 · **Forks**: 469 · **Open issues**: 1,023 · **Contributors**: 104
+- **Stars**: 9,253 · **Forks**: 470 · **Open issues**: 1,023 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 1 · **Closed issues**: 975 · **Open issues**: 48 · **Commits**: 4761
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 1 · **Closed issues**: 978 · **Open issues**: 45 · **Commits**: 4816
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 1 | 1 | 20 | 2 | 205 |
-| last60d | 2026-10-08 | 1 | 2 | 1 | 37 | 2 | 320 |
-| 90d | 2026-09-08 | 1 | 3 | 1 | 43 | 2 | 429 |
-| last180d | 2026-06-10 | 3 | 15 | 1 | 69 | 2 | 624 |
-| 360d | 2025-12-12 | 5 | 31 | 1 | 143 | 4 | 770 |
-| last720d | 2024-12-17 | 7 | 53 | 1 | 223 | 8 | 1094 |
+| 30d | 2026-11-08 | 1 | 1 | 1 | 21 | 1 | 260 |
+| last60d | 2026-10-09 | 1 | 2 | 1 | 38 | 1 | 375 |
+| 90d | 2026-09-09 | 1 | 3 | 1 | 43 | 1 | 484 |
+| last180d | 2026-06-11 | 3 | 15 | 1 | 70 | 1 | 679 |
+| 360d | 2025-12-13 | 5 | 31 | 1 | 144 | 3 | 825 |
+| last720d | 2024-12-18 | 7 | 53 | 1 | 224 | 7 | 1145 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:18Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:42:28Z._
