@@ -14,11 +14,11 @@ x install sh
 
 ## Code insight
 
-Total: **49,152** lines of code across **107** files in the top 5 languages.
+Total: **48,961** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,318 | 10,663 | 2,216 | 94 |
+| Go | 41,127 | 10,665 | 2,211 | 94 |
 | Json | 6,269 | 0 | 0 | 2 |
 | Sh | 961 | 98 | 115 | 7 |
 | Bash | 591 | 23 | 68 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.15.0` (2026-12-01)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 9,259 · **Forks**: 471 · **Open issues**: 1,024 · **Contributors**: 104
+- **Stars**: 9,261 · **Forks**: 473 · **Open issues**: 1,027 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 1 · **Closed issues**: 978 · **Open issues**: 46 · **Commits**: 4822
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 1 · **Closed issues**: 979 · **Open issues**: 48 · **Commits**: 4834
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 1 | 1 | 21 | 2 | 266 |
-| last60d | 2026-10-10 | 1 | 2 | 1 | 38 | 2 | 381 |
-| 90d | 2026-09-10 | 1 | 3 | 1 | 43 | 2 | 490 |
-| last180d | 2026-06-12 | 3 | 15 | 1 | 70 | 2 | 685 |
-| 360d | 2025-12-14 | 5 | 31 | 1 | 144 | 4 | 831 |
-| last720d | 2024-12-19 | 7 | 53 | 1 | 224 | 8 | 1151 |
+| 30d | 2026-11-10 | 1 | 1 | 1 | 22 | 4 | 278 |
+| last60d | 2026-10-11 | 1 | 2 | 1 | 39 | 4 | 393 |
+| 90d | 2026-09-11 | 1 | 3 | 1 | 44 | 4 | 502 |
+| last180d | 2026-06-13 | 3 | 14 | 1 | 71 | 4 | 697 |
+| 360d | 2025-12-15 | 5 | 31 | 1 | 145 | 6 | 843 |
+| last720d | 2024-12-20 | 7 | 53 | 1 | 225 | 10 | 1163 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:47:38Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:58:09Z._
