@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,282 · **Forks**: 474 · **Open issues**: 1,029 · **Contributors**: 104
+- **Stars**: 9,284 · **Forks**: 475 · **Open issues**: 1,029 · **Contributors**: 104
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 1 | 0 | 23 | 2 | 381 |
-| last60d | 2026-10-20 | 1 | 1 | 0 | 35 | 2 | 536 |
-| 90d | 2026-09-20 | 1 | 3 | 0 | 47 | 2 | 669 |
-| last180d | 2026-06-22 | 3 | 14 | 0 | 74 | 2 | 864 |
-| 360d | 2025-12-24 | 5 | 31 | 0 | 149 | 4 | 998 |
-| last720d | 2024-12-29 | 7 | 53 | 0 | 229 | 8 | 1325 |
+| 30d | 2026-11-20 | 1 | 1 | 0 | 23 | 2 | 381 |
+| last60d | 2026-10-21 | 1 | 1 | 0 | 35 | 2 | 536 |
+| 90d | 2026-09-21 | 1 | 3 | 0 | 47 | 2 | 669 |
+| last180d | 2026-06-23 | 3 | 14 | 0 | 74 | 2 | 864 |
+| 360d | 2025-12-25 | 5 | 31 | 0 | 149 | 4 | 998 |
+| last720d | 2024-12-30 | 7 | 53 | 0 | 228 | 8 | 1325 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:27:39Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:01Z._
