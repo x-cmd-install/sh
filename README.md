@@ -14,11 +14,11 @@ x install sh
 
 ## Code insight
 
-Total: **46,146** lines of code across **107** files in the top 5 languages.
+Total: **46,176** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 38,246 | 17,570 | 2,304 | 94 |
+| Go | 38,276 | 17,647 | 2,305 | 94 |
 | Json | 6,335 | 0 | 0 | 2 |
 | Sh | 961 | 98 | 115 | 7 |
 | Bash | 591 | 23 | 68 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.15.0` (2026-12-01)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-20
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 9,284 · **Forks**: 475 · **Open issues**: 1,029 · **Contributors**: 104
+- **Stars**: 9,284 · **Forks**: 475 · **Open issues**: 1,030 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 990 · **Open issues**: 39 · **Commits**: 5001
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 1003 · **Open issues**: 27 · **Commits**: 5012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 1 | 0 | 23 | 2 | 381 |
-| last60d | 2026-10-21 | 1 | 1 | 0 | 35 | 2 | 536 |
-| 90d | 2026-09-21 | 1 | 3 | 0 | 47 | 2 | 669 |
-| last180d | 2026-06-23 | 3 | 14 | 0 | 74 | 2 | 864 |
-| 360d | 2025-12-25 | 5 | 31 | 0 | 149 | 4 | 998 |
-| last720d | 2024-12-30 | 7 | 53 | 0 | 228 | 8 | 1325 |
+| 30d | 2026-11-21 | 1 | 1 | 0 | 24 | 2 | 390 |
+| last60d | 2026-10-22 | 1 | 1 | 0 | 36 | 2 | 533 |
+| 90d | 2026-09-22 | 1 | 3 | 0 | 48 | 2 | 679 |
+| last180d | 2026-06-24 | 3 | 14 | 0 | 75 | 2 | 875 |
+| 360d | 2025-12-26 | 5 | 31 | 0 | 149 | 4 | 988 |
+| last720d | 2024-12-31 | 7 | 53 | 0 | 230 | 7 | 1336 |
 
 ## Release assets
 
@@ -78,6 +78,10 @@ Lowest-scoring checks:
 | [shfmt_v3.15.0_windows_386.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_386.exe) | 3.5 MiB | `native/win/x64` |
 | [shfmt_v3.15.0_windows_amd64.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe) | 3.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/sh). **9** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +91,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:01Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:06Z._
