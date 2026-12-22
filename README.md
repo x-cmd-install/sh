@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,284 · **Forks**: 475 · **Open issues**: 1,030 · **Contributors**: 104
+- **Stars**: 9,289 · **Forks**: 475 · **Open issues**: 1,031 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 1003 · **Open issues**: 27 · **Commits**: 5012
+- **Releases**: 56 · **Merged PRs**: 303 · **Open PRs**: 0 · **Closed issues**: 1003 · **Open issues**: 28 · **Commits**: 5012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 0 | 24 | 2 | 390 |
-| last60d | 2026-10-22 | 1 | 1 | 0 | 36 | 2 | 533 |
-| 90d | 2026-09-22 | 1 | 3 | 0 | 48 | 2 | 679 |
-| last180d | 2026-06-24 | 3 | 14 | 0 | 75 | 2 | 875 |
-| 360d | 2025-12-26 | 5 | 31 | 0 | 149 | 4 | 988 |
-| last720d | 2024-12-31 | 7 | 53 | 0 | 230 | 7 | 1336 |
+| 30d | 2026-11-22 | 1 | 1 | 0 | 24 | 3 | 390 |
+| last60d | 2026-10-23 | 1 | 1 | 0 | 36 | 3 | 533 |
+| 90d | 2026-09-23 | 1 | 3 | 0 | 48 | 3 | 679 |
+| last180d | 2026-06-25 | 3 | 14 | 0 | 75 | 3 | 875 |
+| 360d | 2025-12-27 | 5 | 31 | 0 | 147 | 5 | 988 |
+| last720d | 2025-01-01 | 7 | 53 | 0 | 230 | 8 | 1336 |
 
 ## Release assets
 
@@ -78,10 +78,6 @@ Lowest-scoring checks:
 | [shfmt_v3.15.0_windows_386.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_386.exe) | 3.5 MiB | `native/win/x64` |
 | [shfmt_v3.15.0_windows_amd64.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe) | 3.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/sh). **9** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +87,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:44:57Z._
