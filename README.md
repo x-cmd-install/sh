@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,311 · **Forks**: 480 · **Open issues**: 1,038 · **Contributors**: 104
+- **Stars**: 9,314 · **Forks**: 480 · **Open issues**: 1,038 · **Contributors**: 104
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 18 | 1 | 494 |
-| last60d | 2026-11-02 | 1 | 1 | 0 | 41 | 1 | 733 |
-| 90d | 2026-10-03 | 1 | 2 | 0 | 53 | 1 | 808 |
-| last180d | 2026-07-05 | 3 | 14 | 0 | 83 | 1 | 1107 |
-| 360d | 2026-01-06 | 5 | 31 | 0 | 157 | 2 | 1220 |
-| last720d | 2025-01-11 | 7 | 53 | 0 | 239 | 4 | 1565 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 17 | 1 | 494 |
+| last60d | 2026-11-03 | 1 | 1 | 0 | 39 | 1 | 733 |
+| 90d | 2026-10-04 | 1 | 2 | 0 | 53 | 1 | 808 |
+| last180d | 2026-07-06 | 3 | 14 | 0 | 83 | 1 | 1107 |
+| 360d | 2026-01-07 | 5 | 31 | 0 | 157 | 2 | 1220 |
+| last720d | 2025-01-12 | 7 | 53 | 0 | 239 | 4 | 1565 |
 
 ## Release assets
 
@@ -78,6 +78,10 @@ Lowest-scoring checks:
 | [shfmt_v3.15.0_windows_386.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_386.exe) | 3.5 MiB | `native/win/x64` |
 | [shfmt_v3.15.0_windows_amd64.exe](https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe) | 3.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/sh). **9** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +91,4 @@ Install metadata for sh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:14:48Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:45:45Z._
